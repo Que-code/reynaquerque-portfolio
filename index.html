@@ -32,6 +32,8 @@ a{color:inherit}
 img{max-width:100%;display:block}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+::selection{background:var(--ink);color:var(--on-ink)}
+input{caret-color:var(--accent)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 .soft{color:var(--soft)}
 .num{font-variant-numeric:tabular-nums}
@@ -67,6 +69,7 @@ nav .btn{min-height:38px;padding:0 14px;font-size:15px}
 /* hero */
 .hero{padding:88px 0 72px}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.hero-grid>*{min-width:0}
 .hero h1{max-width:13ch}
 .hero .lead{font-size:20px;line-height:1.55;color:var(--soft);margin-top:24px;max-width:38ch}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
@@ -98,7 +101,7 @@ nav .btn{min-height:38px;padding:0 14px;font-size:15px}
 .log{list-style:none;border-top:1px solid var(--line);padding:12px 18px 14px;font-size:14px;color:var(--soft);min-height:96px}
 .log li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 0;transition:opacity .3s ease}
 .log li:first-child{color:var(--ink)}
-.log time{display:inline-block;width:48px}
+.log time{margin-right:10px}
 .demo-note{font-size:14px;color:var(--soft);margin-top:12px}
 
 /* tools: a sentence, not a logo parade */
@@ -259,7 +262,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px}
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1>Stop losing money to follow-ups nobody has time for.</h1>
+        <h1>Stop losing money to follow‑ups nobody has time for.</h1>
         <p class="lead">I build AI automations that chase old leads, answer replies and send booking links on their own, and hand the tricky ones to you.</p>
         <div class="ctas">
           <a class="btn" href="#book">Book a discovery call</a>
@@ -271,25 +274,25 @@ footer{border-top:1px solid var(--line);padding:32px 0 44px}
         <div class="demo" id="demo">
           <div class="demo-head"><span>Reply handler</span><span class="state"><i></i>Running</span></div>
           <ul class="inbox" id="inbox" aria-label="Sample replies. Pick one to see where it goes."></ul>
-          <svg class="flow" viewBox="0 0 400 236" role="img" aria-label="A new reply is read by AI, then sent one of four ways: booking link, answered, unsubscribed, or sent to you.">
-            <path class="wire" id="w-in" d="M100 118H140"/>
-            <path class="wire" id="w-0" d="M240 118C262 118 258 22 280 22"/>
-            <path class="wire" id="w-1" d="M240 118C262 118 258 86 280 86"/>
-            <path class="wire" id="w-2" d="M240 118C262 118 258 150 280 150"/>
-            <path class="wire" id="w-3" d="M240 118C262 118 258 214 280 214"/>
-            <rect class="node" id="n-in" x="1" y="94" width="99" height="48" rx="5"/>
+          <svg class="flow" viewBox="0 0 420 236" role="img" aria-label="A new reply is read by AI, then sent one of four ways: booking link, answered, unsubscribed, or sent to you.">
+            <path class="wire" id="w-in" d="M119 118H150"/>
+            <path class="wire" id="w-0" d="M250 118C270 118 264 22 284 22"/>
+            <path class="wire" id="w-1" d="M250 118C270 118 264 86 284 86"/>
+            <path class="wire" id="w-2" d="M250 118C270 118 264 150 284 150"/>
+            <path class="wire" id="w-3" d="M250 118C270 118 264 214 284 214"/>
+            <rect class="node" id="n-in" x="1" y="94" width="118" height="48" rx="5"/>
             <text x="14" y="114">New reply</text><text class="small" x="14" y="130">Gmail or Outlook</text>
-            <rect class="node" id="n-ai" x="140" y="94" width="100" height="48" rx="5"/>
-            <text x="153" y="114">AI reads it</text><text class="small" id="intent" x="153" y="130">Waiting</text>
+            <rect class="node" id="n-ai" x="150" y="94" width="100" height="48" rx="5"/>
+            <text x="163" y="114">AI reads it</text><text class="small" id="intent" x="163" y="130">Waiting</text>
             <g>
-              <rect class="node" id="n-0" x="280" y="2" width="119" height="40" rx="5"/><text x="293" y="26">Booking link</text><path class="tick" id="t-0" d="M378 22l4 4 7-8"/>
-              <rect class="node" id="n-1" x="280" y="66" width="119" height="40" rx="5"/><text x="293" y="90">Answered</text><path class="tick" id="t-1" d="M378 86l4 4 7-8"/>
-              <rect class="node" id="n-2" x="280" y="130" width="119" height="40" rx="5"/><text x="293" y="154">Unsubscribed</text><path class="tick" id="t-2" d="M378 150l4 4 7-8"/>
-              <rect class="node" id="n-3" x="280" y="194" width="119" height="40" rx="5"/><text x="293" y="218">Sent to you</text><path class="tick" id="t-3" d="M378 214l4 4 7-8"/>
+              <rect class="node" id="n-0" x="284" y="2" width="135" height="40" rx="5"/><text x="297" y="26">Booking link</text><path class="tick" id="t-0" d="M399 22l4 4 7-8"/>
+              <rect class="node" id="n-1" x="284" y="66" width="135" height="40" rx="5"/><text x="297" y="90">Answered</text><path class="tick" id="t-1" d="M399 86l4 4 7-8"/>
+              <rect class="node" id="n-2" x="284" y="130" width="135" height="40" rx="5"/><text x="297" y="154">Unsubscribed</text><path class="tick" id="t-2" d="M399 150l4 4 7-8"/>
+              <rect class="node" id="n-3" x="284" y="194" width="135" height="40" rx="5"/><text x="297" y="218">Sent to you</text><path class="tick" id="t-3" d="M399 214l4 4 7-8"/>
             </g>
-            <circle class="token" id="token" r="4" cx="100" cy="118" opacity="0"/>
+            <circle class="token" id="token" r="4" cx="119" cy="118" opacity="0"/>
           </svg>
-          <ul class="log num" id="log" aria-live="off"></ul>
+          <ul class="log" id="log" aria-live="off"></ul>
         </div>
         <p class="demo-note">A demo with invented customers. Pick a reply to see where it goes.</p>
       </div>
@@ -589,7 +592,7 @@ async function play(i, g){
   rows.forEach((r,k) => r.setAttribute("aria-current", String(k === i)));
   $("n-in").classList.add("on"); intent.textContent = "Waiting";
   await wait(500); if (g !== gen) return false;
-  token.setAttribute("cx", 100); token.setAttribute("cy", 118); token.setAttribute("opacity","1");
+  token.setAttribute("cx", 119); token.setAttribute("cy", 118); token.setAttribute("opacity","1");
   await travel($("w-in"), 500, g); if (g !== gen) return false;
   $("n-in").classList.remove("on"); $("n-ai").classList.add("on"); intent.textContent = "Reading…";
   await wait(700); if (g !== gen) return false;
